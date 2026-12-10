@@ -1,0 +1,9 @@
+{
+  "name": "reseller-pluck-preview",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": { "audit": "node audit.mjs", "test": "node --test" }
+}

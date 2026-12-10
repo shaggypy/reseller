@@ -1,0 +1,61 @@
+{
+  "capturedAt": "2026-12-10T19:16:12.688Z",
+  "store": {
+    "endpoint": "https://plucklive.com/api/v1/store-tech-stack?url=https%3A%2F%2Fwww.allbirds.com%2F",
+    "body": {
+      "url": "https://www.allbirds.com/",
+      "hostname": "www.allbirds.com",
+      "platform": "Shopify",
+      "payments": [
+        "Apple Pay"
+      ],
+      "pixelsAndAnalytics": [
+        "Google Tag Manager",
+        "Hotjar / Clarity"
+      ],
+      "marketingAndCommerceApps": [
+        "Yotpo",
+        "Attentive SMS"
+      ],
+      "hasLiveShoppingWidget": false,
+      "currency": "USD",
+      "title": "The World’s Most Comfortable Shoes",
+      "latencyMs": 322
+    }
+  },
+  "product": "Running shoes",
+  "hooks": [
+    {
+      "text": "Could these shoes fit an entire day of walking?",
+      "endpoint": "https://plucklive.com/api/v1/score-hook?hook=Could+these+shoes+fit+an+entire+day+of+walking%3F&product=Running+shoes",
+      "body": {
+        "score": 1.03,
+        "verdict": "average",
+        "probabilities": {
+          "0": 0.28206103670985394,
+          "1": 0.4489972536859581,
+          "2": 0.22150839969182298,
+          "3": 0.047433309912365045
+        },
+        "engine": "gemini-decision-1",
+        "latencyMs": 240
+      }
+    },
+    {
+      "text": "From sidewalk to coffee stop, here is how these walk.",
+      "endpoint": "https://plucklive.com/api/v1/score-hook?hook=From+sidewalk+to+coffee+stop%2C+here+is+how+these+walk.&product=Running+shoes",
+      "body": {
+        "score": 0.83,
+        "verdict": "average",
+        "probabilities": {
+          "0": 0.37841085703803046,
+          "1": 0.44165084965252455,
+          "2": 0.15097717648882067,
+          "3": 0.028961116820624196
+        },
+        "engine": "gemini-decision-1",
+        "latencyMs": 166
+      }
+    }
+  ]
+}
